@@ -1,0 +1,13 @@
+{
+    "REGISTRERINGS_NUMMER": "String",
+    "INNKOMMET": "datetime",
+    "KUNDE_FODSEL_ELLER_ORG_NUM": "number", 
+    "TYPE": "String", 
+    "BESKRIVELSE": "String", 
+    "SEGMENT": "String", 
+    "FORS_FODSEL_ELLER_ORG_NUM": "number", 
+    "SAKSBEHANDLER": "String",
+    "ANTALL_RESERVASJONER": "number",
+    "EIER_TILORDNET_DATO": "datetime",
+    "LUKKET":"number (0|1)"
+}
